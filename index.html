@@ -222,13 +222,15 @@ hindfix
 <section id="start" style="padding: clamp(56px, 7.6vw, 110px) clamp(18px, 2.2vw, 32px); border-bottom: 1px solid #111111">
 <div style="max-width: 1376px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 56px; align-items: center">
 <h2 class="cond" style="margin: 0; font-size: clamp(29px, 6.67vw, 96px); line-height: 0.88">Three lines, <span class="it" style="font-size: clamp(32px, 7.36vw, 106px)">any</span> agent</h2>
-<div class="mono term" style="background: #111111; color: #F2F0EA; padding: 28px 30px; font-size: 15px; line-height: 2; overflow-x: auto; white-space: nowrap">
+<div style="min-width: 0">
+<div class="mono term" style="background: #111111; color: #F2F0EA; padding: clamp(18px, 2vw, 28px) clamp(18px, 2.2vw, 30px); font-size: clamp(13px, 1.25vw, 15px); line-height: 2; overflow-x: auto">
 <div><span style="color: #D7FF3A">$</span> pip install hindfix</div>
 <div><span style="color: #D7FF3A">$</span> hindfix init &amp;&amp; hindfix all . --agent claude</div>
 <div style="color: #A8A59C">mined 61 · validated 48 · running claude in docker</div>
 <div><span style="color: #D7FF3A">$</span> open .hindfix/report.html</div>
 </div>
 <p class="mono" style="margin: 14px 0 0; font-size: 14px; line-height: 1.6">Or in CI: <a href="https://github.com/hindfix/action" style="color: inherit; font-weight: 600">uses: hindfix/action@v1</a> runs it on your own GitHub runners, on a schedule.</p>
+</div>
 </div>
 </section>
 
